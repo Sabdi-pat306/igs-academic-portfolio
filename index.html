@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patricia Sabdio's IGS academic portfolio at Dedan Kimathi University of Technology.">
+  <title>Patricia Sabdio | IGS Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Portfolio home">
+      <img src="images/profile-photo.jpg" alt="Patricia Sabdio" class="brand-mark">
+      <span>PATRICIA SABDIO <small>ACADEMIC PORTFOLIO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">DEDAN KIMATHI UNIVERSITY OF TECHNOLOGY</p>
+        <h1>My <span>IGS</span><br>Academic Portfolio</h1>
+        <p class="hero-copy">A collection of my personal, academic, cultural and professional development work, presented in one place.</p>
+        <div class="hero-meta">
+          <span>Patricia Sabdio</span><i></i><span>BSc Information Technology</span><i></i><span>2026</span>
+        </div>
+        <a class="primary-button" href="#portfolio">Explore my portfolio <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-card">
+          <span class="art-label">MY JOURNEY</span>
+          <div class="art-line"></div>
+          <strong>Learning.<br>Growing.<br>Contributing.</strong>
+          <span class="art-foot">A record of development</span>
+        </div>
+        <div class="floating-tag tag-top">01 — 10</div>
+        <div class="floating-tag tag-bottom">Ideas into impact</div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div>
+        <p class="eyebrow">WELCOME</p>
+        <h2>A record of learning<br>and personal growth.</h2>
+      </div>
+      <p class="intro-copy">This portfolio brings together the ten required components of my IGS programme. Each section contains the relevant document, presentation, video or supporting evidence for easy review.</p>
+    </section>
+
+    <section class="portfolio-section section-wrap" id="portfolio">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Portfolio components</h2></div>
+        <p>Browse each component below.<br>Use the links provided to view or download the work.</p>
+      </div>
+      <div class="progress-row">
+        <span>10 required components</span><span id="resourceCount">Resources will appear as links are added</span>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="closing section-wrap">
+      <p class="eyebrow">THANK YOU FOR VISITING</p>
+      <h2>Thank you for taking<br>the time to review my work.</h2>
+      <p>Dedan Kimathi University of Technology · IGS Academic Portfolio</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Patricia Sabdio</span>
+    <span>IGS Academic Portfolio</span>
+  </footer>
+</body>
+</html>

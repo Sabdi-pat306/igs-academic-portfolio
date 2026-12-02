@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trilingual CV | Patricia Sabdio</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eef1f4;
+  font-family: Arial, sans-serif;
+  color: #263447;
+}
+
+.topbar {
+  background: #142b4a;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.topbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.language-area {
+  text-align: center;
+  padding: 28px 15px 15px;
+}
+
+.language-area h1 {
+  color: #142b4a;
+  margin: 0 0 8px;
+  font-size: 27px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.tabs button {
+  padding: 11px 25px;
+  border: 1px solid #43546a;
+  background: white;
+  color: #43546a;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #43546a;
+  color: white;
+}
+
+.cv-page {
+  width: min(100% - 30px, 950px);
+  margin: 15px auto 50px;
+  background: white;
+  display: grid;
+  grid-template-columns: 31% 69%;
+  box-shadow: 0 5px 25px rgba(0,0,0,.12);
+  min-height: 1100px;
+}
+
+.sidebar {
+  background: #43546a;
+  color: white;
+  padding: 25px 20px;
+}
+
+.profile-photo {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  display: block;
+  margin: 0 auto 35px;
+}
+
+.side-section {
+  margin-bottom: 28px;
+}
+
+.side-section h3 {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: normal;
+  border-bottom: 1px solid white;
+  padding-bottom: 7px;
+  margin-bottom: 12px;
+}
+
+.side-section p,
+.side-section li {
+  color: #f0f3f7;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.side-section ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.main-content {
+  padding: 35px 28px;
+  background: white;
+}
+
+.cv-name {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #202020;
+  margin: 0 0 25px;
+  border-bottom: 1px solid #999;
+  padding-bottom: 15px;
+}
+
+.main-section {
+  margin-bottom: 25px;
+}
+
+.main-section h2 {
+  font-family: Georgia, serif;
+  color: #222;
+  font-size: 18px;
+  border-bottom: 1px solid #777;
+  padding-bottom: 7px;
+  margin: 0 0 15px;
+}
+
+.main-section h3 {
+  font-size: 14px;
+  color: #202020;
+  margin: 16px 0 7px;
+}
+
+.main-section p,
+.main-section li {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #303030;
+}
+
+.main-section ul {
+  padding-left: 22px;
+}
+
+.cv-page[hidden] {
+  display: none;
+}
+
+.footer {
+  background: #142b4a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+
+@media(max-width:650px) {
+  .cv-page {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    padding: 25px;
+  }
+
+  .main-content {
+    padding: 25px 20px;
+  }
+
+  .cv-name {
+    font-size: 19px;
+  }
+}
+
+@media print {
+  .topbar, .language-area, .footer {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
+
+  .cv-page {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <a href="../index.html">PS | PATRICIA SABDIO</a>
+  <a href="../index.html">← Back to Portfolio</a>
+</header>
+
+<section class="language-area">
+  <h1>Curriculum Vitae</h1>
+  <p>My professional profile in three languages</p>
+
+  <div class="tabs">
+    <button class="active" onclick="showCV('english',this)">English</button>
+    <button onclick="showCV('swahili',this)">Kiswahili</button>
+    <button onclick="showCV('somali',this)">Somali</button>
+  </div>
+</section>
+
+<!-- ENGLISH CV -->
+<div class="cv-page" id="english">
+
+<aside class="sidebar">
+
+<img src="../images/profile-photo.jpg"
+     alt="Patricia Sabdio"
+     class="profile-photo">
+
+<div class="side-section">
+<h3>CONTACT</h3>
+<p>☎ 0701542616</p>
+<p>✉ sabdiokesa@gmail.com</p>
+<p>⌖ Nyeri, Kenya</p>
+<p>LinkedIn: linkedin.com/in/patricia-sabdio</p>
+<p>GitHub: github.com/sabdi-pat306</p>
+</div>
+
+<div class="side-section">
+<h3>SKILLS</h3>
+<ul>
+<li>Communication skills</li>
+<li>Problem solving</li>
+<li>MS Office: Word, Excel, PPT</li>
+<li>Time Management</li>
+<li>Teamwork</li>
+<li>Adaptability</li>
+<li>Leadership</li>
+<li>Networking</li>
+<li>Git and GitHub</li>
+<li>Python, Java, HTML, C/C++</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>LANGUAGES</h3>
+<ul>
+<li>English</li>
+<li>Kiswahili</li>
+<li>Somali</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>REFERENCES</h3>
+<p>Available upon request.</p>
+</div>
+
+</aside>
+
+<main class="main-content">
+
+<h1 class="cv-name">LENANYANGERA PATRICIA SABDIO</h1>
+
+<section class="main-section">
+<h2>PROFESSIONAL SUMMARY</h2>
+<p>
+Motivated and detail-oriented undergraduate senior in Information Technology
+with hands-on experience in systems administration, networking, software
+deployment, mobile application development, and professional customer support.
+Skilled in diagnosing technical issues, configuring network environments,
+and bridging technical problem-solving with user-centric communication.
+Eager to contribute technical expertise and innovative problem-solving
+to dynamic IT environments.
+</p>
+</section>
+
+<section class="main-section">
+<h2>EDUCATION</h2>
+<h3>Bachelor of Science in Information Technology</h3>
+<p>Dedan Kimathi University of Technology (DeKUT), Nyeri, Kenya</p>
+<p>Expected Graduation: May 2027</p>
+<p><b>Relevant Coursework:</b> Mobile Application Programming,
+Distributed Systems, Database Systems, Computer Networks,
+Human-Computer Interaction, Project Management.</p>
+
+<h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+<p>Chogoria Girls' High School, Tharaka-Nithi County, Kenya</p>
+<p>2019 – 2022</p>
+</section>
+
+<section class="main-section">
+<h2>INTERNSHIPS</h2>
+<h3>ICT Department Intern | Rural Electrification and Renewable Energy Corporation – Nairobi, Kenya</h3>
+<p>February 2025 – May 2025</p>
+<ul>
+<li>Conducted computer hardware setup, software installation,
+network configuration, and operating system deployment.</li>
+<li>Managed system administration tasks and resolved user profile
+registry errors.</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>PROJECTS</h2>
+<h3>DeKUT Lost & Found App</h3>
+<ul>
+<li>Developing a secure mobile asset-retrieval platform featuring
+a FastAPI backend and multimodal AI matching.</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>CERTIFICATIONS</h2>
+<ul>
+<li>Linux Essentials | Cisco Networking Academy (2025)</li>
+<li>Operating Systems Basics | Cisco Networking Academy (2024)</li>
+<li>Network Technician Career Path | Cisco Networking Academy (2024)</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<!-- KISWAHILI CV -->
+<div class="cv-page" id="swahili" hidden>
+
+<aside class="sidebar">
+
+<img src="../images/profile-photo.jpg"
+     alt="Patricia Sabdio"
+     class="profile-photo">
+
+<div class="side-section">
+<h3>MAWASILIANO</h3>
+<p>☎ 0701542616</p>
+<p>✉ sabdiokesa@gmail.com</p>
+<p>⌖ Nyeri, Kenya</p>
+<p>LinkedIn: linkedin.com/in/patricia-sabdio</p>
+<p>GitHub: github.com/sabdi-pat306</p>
+</div>
+
+<div class="side-section">
+<h3>UJUZI</h3>
+<ul>
+<li>Ujuzi wa mawasiliano</li>
+<li>Utatuzi wa matatizo</li>
+<li>MS Office: Word, Excel, PPT</li>
+<li>Usimamizi wa wakati</li>
+<li>Kazi ya pamoja</li>
+<li>Uwezo wa kukubali mabadiliko</li>
+<li>Uongozi</li>
+<li>Mitandao ya Kompyuta</li>
+<li>Git na GitHub</li>
+<li>Python, Java, HTML, C/C++</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>LUGHA</h3>
+<ul>
+<li>Kiingereza</li>
+<li>Kiswahili</li>
+<li>Somali</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>WADHAMINI</h3>
+<p>Zinapatikana zikiombwa.</p>
+</div>
+
+</aside>
+
+<main class="main-content">
+
+<h1 class="cv-name">LENANYANGERA PATRICIA SABDIO</h1>
+
+<section class="main-section">
+<h2>MUHTASARI WA KITAALUMA</h2>
+<p>
+Mwanafunzi wa mwaka wa mwisho wa Shahada ya Kwanza ya Teknolojia ya Habari (IT)
+mwenye ari na umakini mkubwa, aliye na uzoefu wa vitendo katika usimamizi wa
+mifumo, mitandao, uwekaji wa programu, uundaji wa programu za simu, na huduma
+za kitaalamu kwa wateja. Stadi katika kutambua na kutatua matatizo ya kiufundi,
+kusAnidi mazingira ya mitandao, na kuunganisha utatuzi wa changamoto za kiufundi
+na mawasiliano yanayomlenga mtumiaji.
+</p>
+</section>
+
+<section class="main-section">
+<h2>ELIMU</h2>
+<h3>Shahada ya Kwanza ya Sayansi katika Teknolojia ya Habari</h3>
+<p>Chuo Kikuu cha Sayansi na Teknolojia cha Dedan Kimathi (DeKUT), Nyeri, Kenya</p>
+<p>Inatarajiwa kuhitimu: Mei 2027</p>
+<p><b>Kozi Muhimu:</b> Uprogramu wa Programu za Simu, Mifumo Iliyosambazwa,
+Mifumo ya Hifadhidata, Mitandao ya Kompyuta, Mwingiliano wa Kompyuta na Binadamu (HCI),
+Usimamizi wa Miradi.</p>
+
+<h3>Cheti cha Elimu ya Sekondari nchini Kenya (KCSE)</h3>
+<p>Shule ya Wasichana ya Chogoria, Kaunti ya Tharaka-Nithi, Kenya</p>
+<p>2019 – 2022</p>
+</section>
+
+<section class="main-section">
+<h2>MAFUNZO YA VITENDO (INTERNSHIPS)</h2>
+<h3>Mwanafunzi wa Idara ya ICT | Shirika la Umeme Vijijini na Nishati Mbadala (REREC) – Nairobi, Kenya</h3>
+<p>Februari 2025 – Mei 2025</p>
+<ul>
+<li>Nilifanya ufungaji wa vifaa vya kompyuta, usakinishaji wa programu,
+usanidi wa mitandao, na uwekaji wa mifumo ya uendeshaji.</li>
+<li>Nilisimamia kazi za usimamizi wa mifumo na kutatua makosa
+ya rejista ya maelezo ya mtumiaji.</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>MIRADI</h2>
+<h3>Programu ya Simu ya Mkononi ya Kuzuia na Kupata Vitu Vilivyopotea (DeKUT Lost & Found App)</h3>
+<ul>
+<li>Ninatengeneza mfumo salama wa simu wa kurejesha mali ukiwa na mfumo wa nyuma
+(backend) wa FastAPI na ulinganishaji wa AI wa pande nyingi (multimodal AI matching).</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>VYETI</h2>
+<ul>
+<li>Linux Essentials | Cisco Networking Academy (2025)</li>
+<li>Operating Systems Basics | Cisco Networking Academy (2024)</li>
+<li>Network Technician Career Path | Cisco Networking Academy (2024)</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<!-- SOMALI CV -->
+<div class="cv-page" id="somali" hidden>
+
+<aside class="sidebar">
+
+<img src="../images/profile-photo.jpg"
+     alt="Patricia Sabdio"
+     class="profile-photo">
+
+<div class="side-section">
+<h3>LA XIRIIR</h3>
+<p>☎ 0701542616</p>
+<p>✉ sabdiokesa@gmail.com</p>
+<p>⌖ Nyeri, Kenya</p>
+<p>LinkedIn: linkedin.com/in/patricia-sabdio</p>
+<p>GitHub: github.com/sabdi-pat306</p>
+</div>
+
+<div class="side-section">
+<h3>XIRFADO</h3>
+<ul>
+<li>Xirfadaha isgaarsiinta</li>
+<li>Xallinta dhibaatooyinka</li>
+<li>MS Office: Word, Excel, PPT</li>
+<li>Maareynta waqtiga</li>
+<li>Ka shaqeynta koox ahaan</li>
+<li>La qabsiga xaaladaha</li>
+<li>Hoggaaminta</li>
+<li>Dhisidda xiriirka dadka (Networking)</li>
+<li>Git iyo GitHub</li>
+<li>Python, Java, HTML, C/C++</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>LUUQADAHA</h3>
+<ul>
+<li>Ingiriisi</li>
+<li>Kiswahili</li>
+<li>Somali</li>
+</ul>
+</div>
+
+<div class="side-section">
+<h3>TIXRAACYADA</h3>
+<p>Waxaa la heli karaa marka la codsado.</p>
+</div>
+
+</aside>
+
+<main class="main-content">
+
+<h1 class="cv-name">LENANYANGERA PATRICIA SABDIO</h1>
+
+<section class="main-section">
+<h2>KOOBAN XIRFADEED</h2>
+<p>
+Arday heer jaamacadeed ah oo dhiirran oo ku takhasusay Teknolojiyadda
+Macluumaadka oo leh khibrad gacan-ku-hayn ah oo ku saabsan maamulka
+nidaamyada, isku-xirka, dejinta barnaamijyada, horumarinta codsiyada
+moobaylka, iyo taageerada macaamiisha xirfadeed. Xirfad u leh ogaanshaha
+arrimaha farsamada, habaynta deegaannada shabakadda, iyo isku-dubaridka
+xallinta dhibaatooyinka farsamada iyadoo la adeegsanayo isgaarsiinta
+diiradda saareysa isticmaalaha.
+</p>
+</section>
+
+<section class="main-section">
+<h2>WAXBARASHADA</h2>
+<h3>Shahaadada Koowaad ee Sayniska ee Tiknoolajiyadda Macluumaadka</h3>
+<p>Jaamacadda Tiknoolajiyadda ee Dedan Kimathi (DeKUT), Nyeri, Kenya</p>
+<p>Wakhtiga la filayo inuu qalin-jabiyo: Maajo 2027</p>
+<p>Casharrada la xiriira: Horumarinta Barnaamijyada Telefoonada Gacanta,
+Nidaamyada Baahsan, Nidaamyada Kaydka Xogta, Shabakadaha Kombiyuutarka,
+Is-dhexgalka Dadka iyo Kombiyuutarka, iyo Maareynta Mashruuca.</p>
+
+<h3>Shahaadada Waxbarashada Dugsiga Sare ee Kenya (KCSE)</h3>
+<p>Dugsiga Sare ee Gabdhaha ee Chogoria, Degmada Tharaka-Nithi, Kenya</p>
+<p>2019 – 2022</p>
+</section>
+
+<section class="main-section">
+<h2>TABABAR SHAQO</h2>
+<h3>Tababare ka tirsan Waaxda ICT | Iskaashiga Korontada Miyiga iyo Tamarta La Cusboonaysiin Karo – Nairobi, Kenya</h3>
+<p>Febraayo 2025 – Maajo 2025</p>
+<ul>
+<li>Waxay qabatay dejinta qalabka kombiyuutarka, rakibidda software-ka,
+habaynta shabakadda, iyo dejinta nidaamka hawlgalka.</li>
+<li>Waxay maareysay hawlaha maamulka nidaamka waxayna xallisay
+khaladaadka diiwaangelinta astaanta isticmaalaha.</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>MASHRUUCYO</h2>
+<h3>Barnaamijka DeKUT ee Lumay & La Helay</h3>
+<ul>
+<li>Samaynta madal ammaan ah oo lagu soo ceshado hantida moobaylka
+oo leh isku-xidhka dib-u-soo-celinta FastAPI iyo isku-xidhka multimodal AI.</li>
+</ul>
+</section>
+
+<section class="main-section">
+<h2>SHAHADOYIN</h2>
+<ul>
+<li>Aasaaska Linux | Cisco Networking Academy (2025)</li>
+<li>Aasaaska Nidaamyada Hawlgelinta | Cisco Networking Academy (2024)</li>
+<li>Dariiqa Xirfadda Farsamo-yaqaanka Shabakadaha | Cisco Networking Academy (2024)</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<footer class="footer">
+© 2026 Patricia Sabdio | IGS Academic Portfolio
+</footer>
+
+<script>
+function showCV(language, button) {
+  document.querySelectorAll(".cv-page").forEach(page => {
+    page.hidden = true;
+  });
+
+  document.getElementById(language).hidden = false;
+
+  document.querySelectorAll(".tabs button").forEach(tab => {
+    tab.classList.remove("active");
+  });
+
+  button.classList.add("active");
+}
+</script>
+
+</body>
+</html>

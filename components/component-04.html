@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Innovation | Patricia Sabdio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;color:#243247;font-family:Arial,sans-serif;line-height:1.65}
+header{background:#142b4a;color:#fff;padding:17px max(22px,calc((100% - 1100px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}
+header a{color:#fff;text-decoration:none;font-weight:600}
+.hero{background:#142b4a;color:white;text-align:center;padding:55px 22px}
+.eyebrow{color:#b9d8d2;font-size:12px;letter-spacing:2px;font-weight:700}
+.hero h1{font-size:clamp(30px,5vw,48px);margin:12px 0;line-height:1.15}
+.hero p{color:#dce5ee;max-width:760px;margin:auto}
+main{max-width:1000px;margin:35px auto 65px;padding:0 20px}
+.panel{background:white;border-radius:12px;padding:25px;margin:22px 0;box-shadow:0 5px 22px rgba(20,43,74,.07)}
+h2{color:#142b4a;margin-top:0;border-bottom:2px solid #008577;padding-bottom:10px}
+.muted{color:#64748b}
+video{width:100%;max-height:620px;background:#111;border-radius:8px}
+.downloads{display:flex;flex-wrap:wrap;gap:12px}
+.downloads a{display:inline-block;padding:12px 16px;background:#142b4a;color:white;text-decoration:none;border-radius:7px;font-weight:600}
+.downloads a:hover{background:#008577}
+.abstract{font-family:Georgia,serif}
+.abstract h3{color:#008577;margin-top:25px}
+.abstract p{white-space:pre-wrap;text-align:justify}
+.viewer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0}
+.viewer button{border:0;border-radius:6px;background:#142b4a;color:white;padding:10px 16px;cursor:pointer}
+.viewer button:disabled{opacity:.4;cursor:not-allowed}
+.slide-image{display:block;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:7px}
+footer{background:#142b4a;color:white;text-align:center;padding:22px;font-size:13px}
+@media(max-width:600px){header{flex-direction:column;align-items:flex-start}.panel{padding:18px}.abstract p{text-align:left}}
+@media print{header,footer,.downloads,.viewer{display:none}body{background:white}.panel{box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+<a href="../index.html">PS | PATRICIA SABDIO</a>
+<a href="../index.html#portfolio">← Back to portfolio</a>
+</header>
+<section class="hero">
+<div class="eyebrow">COMPONENT 04 · IT INNOVATION</div>
+<h1>DeKUT Lost &amp; Found: AI-Driven Mobile Asset Retrieval</h1>
+<p>Original video presentation, PowerPoint slides and trilingual abstracts.</p>
+</section>
+<main>
+<section class="panel">
+<h2>Video presentation</h2>
+<p class="muted">Watch the original submitted video.</p>
+<iframe
+    width="100%"
+    height="450"
+    src="https://www.youtube.com/embed/eC-OLwI3NFc"
+    title="IT Innovation Video"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+</section>
+    
+<section class="panel">
+<h2>Original files</h2>
+<p class="muted">These are the original files supplied for this component, retained without editing.</p>
+<div class="downloads">
+<a href="../files/INNOVATION%20ABSTRACT.docx" download>Download original abstracts (Word)</a>
+<a href="../files/INNOVATION%20VIDEO.mp4" download>Download original video</a>
+</div>
+</section>
+<section class="panel abstract">
+<h2>Abstracts</h2>
+<h3>1. English Abstract</h3>
+<p>Title: DeKUT Lost &amp; Found: An AI-Driven Mobile Asset Retrieval System for University Campuses Abstract: Universities are high-density hubs where students frequently misplace critical personal belongings, academic materials, and identification documents. Traditional lost and found systems rely heavily on manual noticeboards or centralized administrative offices, often leading to delayed recoveries or lost items. This innovation presents the DeKUT Lost &amp; Found mobile application, a secure, digital asset-retrieval platform designed specifically for Dedan Kimathi University of Technology. Built using a robust Python FastAPI backend, PostgreSQL database, SQLAlchemy ORM, and secure PyJWT authentication, the system integrates vector similarity matching algorithms to intelligently pair lost item descriptions with found reports. By bridging mobile accessibility with automated notification workflows, this application streamlines campus recovery operations, reduces administrative friction, and provides a scalable, user-centric model for institutional asset management.</p>
+<h3>2. Swahili Abstract (Muhtasari wa Kiswahili)</h3>
+<p>Kichwa cha Habari: DeKUT Lost &amp; Found: Mfumo wa Simu wa Kurejesha Mali kwa Kutumia AI kwa Vyuo Vikuu Muhtasari: Vyuo vikuu ni maeneo yenye shughuli nyingi ambapo wanafunzi hupoteza mara kwa mara mali zao za kibinafsi, vifaa vya masomo, na vitambulisho. Mifumo ya kienyeji ya kutafuta vitu vilivyopotea inategemea mbao za matangazo au ofisi za kiutawala, jambo ambalo mara nyingi huchelewesha upatikanaji wa mali hizo. Ubunifu huu unatoa programu ya simu ya DeKUT Lost &amp; Found, ambayo ni mfumo salama wa kidijitali ulioundwa maalum kwa ajili ya Chuo Kikuu cha Teknolojia cha Dedan Kimathi. Imejengwa kwa kutumia mfumo thabiti wa Python FastAPI kwa upande wa nyuma (backend), hifadhidata ya PostgreSQL, SQLAlchemy, na usalama wa PyJWT, mfumo huu unatumia algoriti za ulinganishaji wa vekta (vector similarity matching) kuoanisha maelezo ya vitu vilivyopotea na ripoti za vitu vilivyopatikana. Kwa kuunganisha urahisi wa matumizi ya simu na arifa za kiotomatiki, programu hii inarahisisha shughuli za urejeshaji mali chuoni na kutoa mfumo thabiti unaomlenga mtumiaji.</p>
+<h3>3. Somali Soo Koobid</h3>
+<p>Cinwaanka: DeKUT Lumay &amp; La Helay: Nidaam Soo Celinta Hantida Moobilka ee AI-ku-shaqaysan ee Xarumaha Jaamacadda Soo Koobid: Jaamacaduhu waa xarumo aad u cufan halkaas oo ardaydu ay si joogto ah u lumiyaan alaabta shaqsiga ah ee muhiimka ah, agabka tacliinta, iyo dukumentiyada aqoonsiga. Nidaamyada lumay iyo kuwa la helay ee dhaqameed waxay si weyn ugu tiirsan yihiin looxyada ogeysiiska gacanta ama xafiisyada maamulka ee dhexe, kuwaas oo inta badan horseeda soo kabasho dib u dhac ah ama alaab lumay. Hal-abuurkani wuxuu soo bandhigayaa codsiga moobaylka ee DeKUT Lost &amp; Found, oo ah goob ammaan ah oo dhijitaal ah oo lagu soo ceshado hantida oo si gaar ah loogu talagalay Jaamacadda Teknolojiyadda ee Dedan Kimathi. Lagu dhisay iyadoo la adeegsanayo dib-u-soo-celin Python FastAPI oo adag, xog-ururin PostgreSQL, SQLAlchemy ORM, iyo xaqiijinta PyJWT oo ammaan ah, nidaamku wuxuu isku daraa algorithms-ka isbarbardhigga isku ekaanshaha vector si uu si caqli leh ugu lammaaneeyo sharraxaadda shayga lumay warbixinnada la helay. Iyada oo isku xidha helitaanka moobaylka iyo socodka shaqada ogeysiiska otomaatiga ah, codsigani wuxuu fududeeyaa hawlgallada soo kabashada xerada, wuxuu yareeyaa khilaafka maamulka, wuxuuna bixiyaa qaab la miisaami karo, oo diiradda saaraya isticmaalka maaraynta hantida hay&#x27;adda.</p>
+</section>
+<a href="../index.html#portfolio" style="color:#008577;font-weight:bold;text-decoration:none">← Back to portfolio</a>
+</main>
+<footer>© 2026 Patricia Sabdio · IGS Academic Portfolio</footer>
+
+</body>
+</html>
